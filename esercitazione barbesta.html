@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Modulo di esempio HTML</title>
+</head>
+<body>
+
+  <h1>Modulo di Registrazione</h1>
+
+  <form action="#" method="post">
+
+    <!-- Esercizio 1: Nome -->
+    <label for="nome">Nome:</label><br>
+    <input type="text" id="nome" name="nome"><br><br>
+
+    <!-- Esercizio 8: Età -->
+    <label for="eta">Età:</label><br>
+    <input type="number" id="eta" name="eta" min="0" max="120"><br><br>
+
+    <!-- Esercizio 9: Email -->
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <!-- Esercizio 3: Paese -->
+    <label for="paese">Paese di residenza:</label><br>
+    <select id="paese" name="paese">
+      <option value="">-- Seleziona --</option>
+      <option value="it">Italia</option>
+      <option value="fr">Francia</option>
+      <option value="de">Germania</option>
+    </select><br><br>
+
+    <!-- Esercizio 5: Genere -->
+    <p>Genere:</p>
+    <label>
+      <input type="radio" name="genere" value="maschio">
+      Maschio
+    </label><br>
+    <label>
+      <input type="radio" name="genere" value="femmina">
+      Femmina
+    </label><br><br>
+
+    <!-- Esercizio 6: Interessi -->
+    <p>Interessi:</p>
+    <label>
+      <input type="checkbox" name="interessi[]" value="sport">
+      Sport
+    </label><br>
+    <label>
+      <input type="checkbox" name="interessi[]" value="musica">
+      Musica
+    </label><br>
+    <label>
+      <input type="checkbox" name="interessi[]" value="cinema">
+      Cinema
+    </label><br><br>
+
+    <!-- Esercizio 4: Commento -->
+    <label for="commento">Commento:</label><br>
+    <textarea id="commento" name="commento" rows="4" cols="40"></textarea><br><br>
+
+    <!-- Esercizio 2: Termini e condizioni -->
+    <label>
+      <input type="checkbox" name="termini" required>
+      Accetto i termini e condizioni
+    </label><br><br>
+
+    <!-- Esercizio 10: Copia email -->
+    <label>
+      <input type="checkbox" name="copia_email">
+      Invia una copia del modulo alla mia email
+    </label><br><br>
+
+    <!-- Esercizio 7: Campo nascosto -->
+    <input type="hidden" name="origine" value="homepage">
+
+    <!-- Pulsante di invio -->
+    <input type="submit" value="Invia modulo">
+
+  </form>
+
+</body>
+</html>
